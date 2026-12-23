@@ -30,8 +30,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Serif TC
 <canvas id="sky" aria-label="一棵由光點組成、會旋轉的聖誕樹"></canvas>
 <div id="card"><p id="oTo"></p><h1><span id="mc">Merry Christmas</span><i id="spark"></i></h1><p id="oMsg"></p></div>
 <style>
-#ui{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 10px);display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 12px;pointer-events:none;transition:opacity .5s}
-#ui small{font-size:13px;color:#c9d8ea;text-align:center;text-shadow:0 1px 6px #030a18}
+#ui{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 66px);display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 12px;pointer-events:none;transition:opacity .5s}
+#ui small{background:#030a18c9;padding:3px 12px;border-radius:14px;font-size:13px;color:#c9d8ea;text-align:center;text-shadow:0 1px 6px #030a18;animation:bye 1.5s 14s forwards}@keyframes bye{to{opacity:0}}
 #ui div{display:flex;gap:8px;pointer-events:auto}
 button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #ffd78966;background:#0a1a30d9;color:var(--ink);cursor:pointer;white-space:nowrap}
 button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -43,6 +43,11 @@ label{display:block;font-size:14px;margin-bottom:12px;color:#d5dfec}
 input,textarea{display:block;width:100%;margin-top:4px;padding:10px 12px;font:inherit;font-size:16px;border-radius:10px;border:1px solid #48607f;background:#06101f;color:#fff;resize:none}
 dialog button{width:100%;background:var(--gold);color:#2a1a00;border:0}
 </style>
+<style>
+#ig{position:fixed;left:50%;transform:translateX(-50%);white-space:nowrap;bottom:calc(env(safe-area-inset-bottom) + 14px);display:flex;align-items:center;min-height:44px;padding:0 8px;font-size:15px;color:#fff3d8;text-decoration:none;text-shadow:0 1px 6px #030a18,0 0 3px #030a18}
+#ig:focus-visible{outline:2px solid var(--gold);border-radius:8px}
+</style>
+<a id="ig" href="https://www.instagram.com/cicichang.journal/" target="_blank" rel="noopener">by @cicichang.journal</a>
 <div id="ui"><small id="hint">點樹會散成星光，點夜空放煙火，左右拖曳轉動</small>
 <div><button id="bCard">寫卡片</button><button id="bMus" aria-pressed="false">音樂</button><button id="bRec">錄影模式</button></div></div>
 <dialog id="dlg" aria-labelledby="dt"><h2 id="dt">寫聖誕卡</h2>
